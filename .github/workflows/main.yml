@@ -28,7 +28,7 @@ jobs:
 
       - name: Deploy Website to S3
         run: |
-          aws s3 sync . s3://revision-github-deployment\
+          aws s3 sync . s3://revision-github-deployment \
             --delete \
             --exclude ".git/*" \
             --exclude ".github/*" \
